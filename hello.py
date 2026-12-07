@@ -1,7 +1,15 @@
 # GREETING
+#print("Hello, World!")
+
 def greet(recipient: str = "World") -> str:
-    return f"Hello, {recipient}!"
+    message = f"Hello, {recipient}!"
+    breakpoint()
+    return message
+
+
+def main() -> None:
+    print(greet())
 
 
 if __name__ == "__main__":
-    print(greet())
+    main()
